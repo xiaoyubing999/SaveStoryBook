@@ -1,0 +1,2 @@
+# SaveStoryBook
+这个项目是开发一个chrome浏览器扩展程序，这个程序可以自动识别是否生成了Gemini的Storybook，如果已经生成了，则自动保存Gemini生成的Storybook中的图片和音频以及文字到本地。
